@@ -1,0 +1,9 @@
+ollama
+transformers
+torch
+requests
+beautifulsoup4
+pandas
+langchain
+scikit-learn
+matplotlib
