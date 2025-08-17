@@ -1,0 +1,28 @@
+[theme]
+# Primary colors
+primaryColor = "#FF6B35"             # Orange accent color for buttons, links, etc.
+backgroundColor = "#FFFFFF"          # Clean white background
+secondaryBackgroundColor = "#F7F7F7" # Light gray for sidebar and containers
+
+# Text colors
+textColor = "#1A1A1A" # Dark text for good contrast
+
+# Base theme
+base = "light" # Use light theme as foundation
+
+[server]
+# Server settings for better performance
+maxUploadSize = 200         # Max file upload size in MB
+maxMessageSize = 200        # Max message size in MB
+enableCORS = false          # Enable if needed for development
+enableXsrfProtection = true # Security setting
+
+[browser]
+# Browser settings
+gatherUsageStats = false # Disable usage statistics
+showErrorDetails = true  # Show error details in development
+
+[client]
+# Client settings
+caching = true          # Enable caching for better performance
+showErrorDetails = true # Show detailed errors
